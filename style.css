@@ -1,0 +1,70 @@
+body {
+
+    color:white;
+    background: black;
+    margin: 0px;
+    font-family: "Federant", serif;
+    margin-bottom: 50px;
+}
+
+header {
+    
+    border-bottom: solid 2px pink;
+    padding: 20px;
+    font-size: 32px;
+    color: rgb(255, 192, 203);
+
+}
+
+.chamada{
+
+    background: rgb(211,96,116,1);
+    padding-bottom: 80px;
+    padding-top: 80px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+
+    margin-right: 5%;
+}
+ 
+h1 {
+  
+  font-size: 37px;
+}
+  
+p {
+   
+  font-size: 23px;
+}
+
+.Categoria-Videos {
+    
+   display: flex;
+   overflow-x: auto;
+   gap: 10px;
+ 
+}
+
+.Categoria {
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-top: 50px;
+
+}
+
+.Categoria-Videos img {
+   opacity: 0.5;
+   height: 200px;
+}
+  
+.Categoria-Videos img:hover {
+    opacity: 1.0;
+    border: 1px solid purple;
+}
+
+.Categoria h2 {
+    color: rgb(211,96,116,1);
+}
